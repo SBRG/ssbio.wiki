@@ -1,0 +1,39 @@
+# Installation for Ubuntu/Linux
+
+1. Download from here: http://mgltools.scripps.edu/downloads#msms, under the header "MSMS 2.6.X - Current Release"
+
+2. Under "MSMS 2.6.1 - Current Release" download the "Unix/Linux i86_64" version - if this doesn't work though you'll want to try the "Unix/Linux i86" version later.
+
+3. Download it, run:
+
+        sudo mkdir /usr/local/lib/msms
+        cd /usr/local/lib/msms
+        sudo tar zxvf /path/to/your/downloaded/file/msms_i86Linux2_2.6.1.tar.gz
+
+4. Link the programs (or add the location to your PATH)
+
+        sudo ln -s /usr/local/lib/msms/msms.i86Linux2.2.6.1 /usr/local/bin/msms
+        sudo ln -s /usr/local/lib/msms/pdb_to_xyzr* /usr/local/bin
+
+5. Fix a bug in the pdb_to_xyzr file (see: http://mailman.open-bio.org/pipermail/biopython/2015-November/015787.html)
+
+        sudo gedit /usr/local/lib/msms/pdb_to_xyzr
+
+    at line 34, change:
+
+        numfile = "./atmtypenumbers"
+
+    to:
+
+        numfile = "/usr/local/lib/msms/atmtypenumbers"
+
+6. Do the same for the file:
+
+        /usr/local/lib/msms/pdb_to_xyzrn file
+
+7. Now try running "msms", it should say
+
+        MSMS 2.6.1 started on structure
+        Copyright M.F. Sanner (1994)
+        Compilation flags -O2 -DVERBOSE -DTIMING
+        MSMS: No input stream specified
