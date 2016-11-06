@@ -15,3 +15,8 @@
 - Replace /I-TASSER4.4/bin/solve with the new file, and try running:
 
         ./solve
+
+### Sources
+
+1. http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3464#comment-3089
+2. http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57#comment-181
