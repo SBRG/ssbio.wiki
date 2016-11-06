@@ -1,3 +1,10 @@
+# Quick links:
+
+- Download: http://mgltools.scripps.edu/downloads#msms
+- Home page: http://mgl.scripps.edu/people/sanner/html/msms_home.html
+- Manual: http://mgl.scripps.edu/people/sanner/html/msms_man.html
+- Paper: http://mgl.scripps.edu/people/sanner/html/papers/msmsTextAndFigs.pdf
+
 # Installation for Ubuntu/Linux
 
 1. Download from here: http://mgltools.scripps.edu/downloads#msms, under the header "MSMS 2.6.X - Current Release"
