@@ -57,8 +57,8 @@
 
         mkdir stride
         cp stride.tar.gz stride
-        tar -zxf stride.tar.gz
         cd stride
+        tar -zxf stride.tar.gz
         make
         cp stride /usr/local/bin
 
