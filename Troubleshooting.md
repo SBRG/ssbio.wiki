@@ -16,7 +16,10 @@
 
         ./solve
 
+- If you get this error you also might want to [install STRIDE from source](https://github.com/nmih/ssbio/wiki/Software-Installations#stride).
+
 ### Sources
 
-1. http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3464#comment-3089
-2. http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57#comment-181
+1. Troubleshooting: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3464#comment-3089
+2. Fixed solve: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57#comment-181
+3. STRIDE: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3760#comment-3617
