@@ -1,6 +1,6 @@
 # Table of Contents
 ## Sequence tools
-- [EMBOSS programs (needle and others)]($emboss-programs-needle-and-others)
+- [EMBOSS programs (needle and others)](https://github.com/nmih/ssbio/wiki/Software-Installations#emboss-programs-needle-and-others)
 
 ## Structure tools
 - [MSMS](#msms)
