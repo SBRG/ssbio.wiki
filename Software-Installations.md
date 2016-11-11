@@ -1,9 +1,11 @@
 # Table of Contents
-1. [MSMS](#msms)
-2. [DSSP](#dssp)
-3. [STRIDE](#stride)
+## Sequence tools
+- [EMBOSS]($EMBOSS programs (needle and others))
 
-
+## Structure tools
+- [MSMS](#msms)
+- [DSSP](#dssp)
+- [STRIDE](#stride)
 
 ## MSMS
 ### Quick links:
