@@ -1,11 +1,12 @@
 # Table of Contents
-## Sequence tools
-- [EMBOSS programs (needle and others)](https://github.com/nmih/ssbio/wiki/Software-Installations#emboss-programs-needle-and-others)
 
-## Structure tools
-- [MSMS](#msms)
-- [DSSP](#dssp)
-- [STRIDE](#stride)
+- Sequence tools
+    - [EMBOSS programs (needle and others)](https://github.com/nmih/ssbio/wiki/Software-Installations#emboss-programs-needle-and-others)
+
+- Structure tools
+    - [MSMS](#msms)
+    - [DSSP](#dssp)
+    - [STRIDE](#stride)
 
 
 -------------------------
@@ -97,7 +98,7 @@
 3. Try running:
 
         stride
-        
+
 
 ## DSSP
 ### Quick links:
