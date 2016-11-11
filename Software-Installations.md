@@ -1,6 +1,6 @@
 # Table of Contents
 ## Sequence tools
-- [EMBOSS]($EMBOSS programs (needle and others))
+- [EMBOSS]($emboss-programs-needle-and-others)
 
 ## Structure tools
 - [MSMS](#msms)
