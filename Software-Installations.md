@@ -1,12 +1,19 @@
-# MSMS
-## Quick links:
+# Table of Contents
+1. [MSMS](#msms)
+2. [DSSP](#dssp)
+3. [STRIDE](#stride)
+
+
+
+## MSMS
+### Quick links:
 
 - Download: http://mgltools.scripps.edu/downloads#msms
 - Home page: http://mgl.scripps.edu/people/sanner/html/msms_home.html
 - Manual: http://mgl.scripps.edu/people/sanner/html/msms_man.html
 - Paper: http://mgl.scripps.edu/people/sanner/html/papers/msmsTextAndFigs.pdf
 
-## Installation for Ubuntu/Linux
+### Installation for Ubuntu/Linux
 
 1. Download from here: http://mgltools.scripps.edu/downloads#msms, under the header "MSMS 2.6.X - Current Release"
 
@@ -48,9 +55,9 @@
 
 
 
-# STRIDE
+## STRIDE
 
-## Installation for Ubuntu/Linux
+### Installation for Ubuntu/Linux
 
 1. Download the source here: http://webclu.bio.wzw.tum.de/stride/install.html
 2. Build the program from source:
@@ -65,3 +72,39 @@
 3. Try running:
 
         stride
+
+
+
+## EMBOSS programs (needle and others)
+### Quick links:
+
+- Home page: http://emboss.sourceforge.net/
+
+### Installation for Ubuntu/Linux
+
+1. Install the EMBOSS package which contains many probrams
+
+        sudo apt-get install emboss
+
+2. And then once that installs, try running the "needle" program:
+
+        needle
+
+
+
+## DSSP
+### Quick links:
+
+- Home page: http://swift.cmbi.ru.nl/gv/dssp/
+
+### Installation for Ubuntu/Linux
+
+1. Install the DSSP package
+
+        sudo apt-get install dssp
+
+2. The program installs itself as "mkdssp", not "dssp", and Biopython looks to execute "dssp", so we need to link the name "dssp" to "mkdssp"
+        
+        sudo ln -s /usr/bin/mkdssp /usr/bin/dssp
+
+3. Then you should be able to run "dssp"
