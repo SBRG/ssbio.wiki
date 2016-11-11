@@ -7,6 +7,29 @@
 - [DSSP](#dssp)
 - [STRIDE](#stride)
 
+
+-------------------------
+# Sequence tools
+
+## EMBOSS programs (needle and others)
+### Quick links:
+
+- Home page: http://emboss.sourceforge.net/
+
+### Installation for Ubuntu/Linux
+
+1. Install the EMBOSS package which contains many probrams
+
+        sudo apt-get install emboss
+
+2. And then once that installs, try running the "needle" program:
+
+        needle
+
+
+---------------------
+# Structure tools
+
 ## MSMS
 ### Quick links:
 
@@ -74,25 +97,7 @@
 3. Try running:
 
         stride
-
-
-
-## EMBOSS programs (needle and others)
-### Quick links:
-
-- Home page: http://emboss.sourceforge.net/
-
-### Installation for Ubuntu/Linux
-
-1. Install the EMBOSS package which contains many probrams
-
-        sudo apt-get install emboss
-
-2. And then once that installs, try running the "needle" program:
-
-        needle
-
-
+        
 
 ## DSSP
 ### Quick links:
