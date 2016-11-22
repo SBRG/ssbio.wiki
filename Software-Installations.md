@@ -1,3 +1,5 @@
+This page is to document how to install popular software programs related to sequence and structural analyses. ssbio wraps a lot of these programs with Python functions to execute them, as well as provides parsers for the output files.
+
 # Table of Contents
 
 - Sequence tools
