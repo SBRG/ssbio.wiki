@@ -4,6 +4,7 @@ This page is to document how to install popular software programs related to seq
 
 - Sequence tools
     - [EMBOSS programs (needle and others)](https://github.com/nmih/ssbio/wiki/Software-Installations#emboss-programs-needle-and-others)
+    - [SCRATCH](#scratch)
 
 - Structure tools
     - [MSMS](#msms)
@@ -29,11 +30,11 @@ This page is to document how to install popular software programs related to seq
 
         needle
 
-## SCRATCH - SSpro, ACCpro
+## SCRATCH
 ### Quick links:
 
 - Home page: http://scratch.proteomics.ics.uci.edu/
-- Download: http://download.igb.uci.edu/#sspro
+- Download (for SSpro and ACCpro): http://download.igb.uci.edu/#sspro
 
 ### Installation for Ubuntu/Linux
 
