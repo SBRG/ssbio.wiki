@@ -38,10 +38,10 @@ This page is to document how to install popular software programs related to seq
 
 ### Installation for Ubuntu/Linux
 
-        wget http://download.igb.uci.edu/SCRATCH-1D_1.1.tar.gz
-        tar -xvzf SCRATCH-1D_1.1.tar.gz
-        cd SCRATCH-1D_1.1
-        perl install.pl
+    wget http://download.igb.uci.edu/SCRATCH-1D_1.1.tar.gz
+    tar -xvzf SCRATCH-1D_1.1.tar.gz
+    cd SCRATCH-1D_1.1
+    perl install.pl
 
 ---------------------
 # Structure tools
