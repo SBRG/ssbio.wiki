@@ -9,7 +9,11 @@
 
         ./solve: /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory
 
-### Solution
+### Solution 1
+
+- Try installing 32-bit libraries according to [this link](http://www.howtodoityourself.org/how-to-fix-libld-linux-so-2-bad-elf-interpreter-no-such-file-or-directory.html)
+
+### Solution 2
 
 - Download this executable: [https://github.com/nmih/ssbio/blob/master/ssbio/etc/solve](https://github.com/nmih/ssbio/blob/master/ssbio/etc/solve), obtained from [here](http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57).
 - Replace /I-TASSER4.4/bin/solve with the new file, and try running:
