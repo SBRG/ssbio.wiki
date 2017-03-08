@@ -1,10 +1,13 @@
-# Package setup
+## Package setup
 
-## `make sure the development packages of libxml2 and libxslt are installed`
+### `make sure the development packages of libxml2 and libxslt are installed`
 
-# I-TASSER
+See: http://stackoverflow.com/questions/5178416/pip-install-lxml-error
 
-## `exp.dat: Line-XXX is missed !!!!!!`
+
+## I-TASSER
+
+### `exp.dat: Line-XXX is missed !!!!!!`
 
 ### Problem
 
