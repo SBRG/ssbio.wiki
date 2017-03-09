@@ -22,7 +22,7 @@ This page is to document how to install popular software programs related to seq
 
 ### Installation for Ubuntu/Linux
 
-1. Install the EMBOSS package which contains many probrams
+1. Install the EMBOSS package which contains many programs
 
         sudo apt-get install emboss
 
