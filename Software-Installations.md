@@ -126,8 +126,8 @@ This page is to document how to install popular software programs related to seq
 
         sudo apt-get install dssp
 
-2. The program installs itself as "mkdssp", not "dssp", and Biopython looks to execute "dssp", so we need to link the name "dssp" to "mkdssp"
+2. The program installs itself as `mkdssp`, not `dssp`, and Biopython looks to execute `dssp`, so we need to symlink the name `dssp` to `mkdssp`
         
         sudo ln -s /usr/bin/mkdssp /usr/bin/dssp
 
-3. Then you should be able to run "dssp"
+3. Then you should be able to run `dssp`
