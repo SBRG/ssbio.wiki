@@ -131,3 +131,20 @@ This page is to document how to install popular software programs related to seq
         sudo ln -s /usr/bin/mkdssp /usr/bin/dssp
 
 3. Then you should be able to run `dssp`
+
+
+## freesasa
+### Quick links:
+
+- Home page: http://freesasa.github.io/
+- Github: https://github.com/mittinatten/freesasa
+
+### Installation for Ubuntu/Linux
+
+*NOTE*: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
+
+1. Download the latest tarball (see home page), expand it and run
+
+        ./configure --enable-python-bindings --with-python="/home/nathan/anaconda3/bin/python" CFLAGS="-fPIC -O2"
+        make
+        sudo make install
