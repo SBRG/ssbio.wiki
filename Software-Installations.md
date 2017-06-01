@@ -151,7 +151,8 @@ TODO: investigate proper installation
 2. Edit the freesasa-2.0/bindings/Makefile, lines 805, 809, 815 to change
 
         python setup.py [...]
-to
+
+    to
 
         /path/to/anaconda/python setup.py [...]
 
