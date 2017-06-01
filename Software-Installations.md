@@ -144,6 +144,9 @@ This page is to document how to install popular software programs related to seq
 **NOTE**: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
 
 **TODO**: investigate proper installation
+    
+    - see: https://github.com/mittinatten/freesasa/issues/15, https://github.com/mittinatten/freesasa/commit/3cdcebdc8c1b21d17d7b36de36a0ab3a9aee458f
+    - related: https://github.com/mittinatten/freesasa/issues/18
 
 1. Download the latest tarball (see home page), expand it and run
 
