@@ -141,8 +141,9 @@ This page is to document how to install popular software programs related to seq
 
 ### Installation for Ubuntu/Linux
 
-*NOTE*: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
-TODO: investigate proper installation
+**NOTE**: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
+
+**TODO**: investigate proper installation
 
 1. Download the latest tarball (see home page), expand it and run
 
