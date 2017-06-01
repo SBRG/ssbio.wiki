@@ -142,9 +142,19 @@ This page is to document how to install popular software programs related to seq
 ### Installation for Ubuntu/Linux
 
 *NOTE*: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
+TODO: investigate proper installation
 
 1. Download the latest tarball (see home page), expand it and run
 
-        ./configure --enable-python-bindings --with-python="/path/to/anaconda/python" CFLAGS="-fPIC -O2"
+        ./configure --enable-python-bindings CFLAGS="-fPIC -O2"
+
+2. Edit the freesasa-2.0/bindings/Makefile, lines 805, 809, 815 to change
+
+        python setup.py [...]
+to
+        /path/to/anaconda/python setup.py [...]
+
+3. Install with
+
         make
         sudo make install
