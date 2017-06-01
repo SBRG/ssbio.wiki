@@ -152,6 +152,7 @@ TODO: investigate proper installation
 
         python setup.py [...]
 to
+
         /path/to/anaconda/python setup.py [...]
 
 3. Install with
