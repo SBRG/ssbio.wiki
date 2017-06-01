@@ -147,6 +147,7 @@ TODO: investigate proper installation
 1. Download the latest tarball (see home page), expand it and run
 
         ./configure --enable-python-bindings CFLAGS="-fPIC -O2"
+        make
 
 2. Edit the freesasa-2.0/bindings/Makefile, lines 805, 809, 815 to change
 
@@ -158,5 +159,4 @@ TODO: investigate proper installation
 
 3. Install with
 
-        make
         sudo make install
