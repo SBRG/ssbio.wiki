@@ -145,6 +145,6 @@ This page is to document how to install popular software programs related to seq
 
 1. Download the latest tarball (see home page), expand it and run
 
-        ./configure --enable-python-bindings --with-python="/home/nathan/anaconda3/bin/python" CFLAGS="-fPIC -O2"
+        ./configure --enable-python-bindings --with-python="/path/to/anaconda/python" CFLAGS="-fPIC -O2"
         make
         sudo make install
