@@ -143,6 +143,8 @@ This page is to document how to install popular software programs related to seq
 
 **NOTE**: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
 
+**NOTE**: freesasa Python bindings do not work with Python 3 - ssbio wraps the command line execution
+
 **TODO**: investigate proper installation
     
 - see: https://github.com/mittinatten/freesasa/issues/15, https://github.com/mittinatten/freesasa/commit/3cdcebdc8c1b21d17d7b36de36a0ab3a9aee458f
