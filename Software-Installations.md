@@ -30,6 +30,14 @@ This page is to document how to install popular software programs related to seq
 
         needle
 
+### Installation for Mac OSX
+
+1. Just install from source
+
+       ./configure
+       make
+
+
 ## SCRATCH
 ### Quick links:
 
@@ -119,6 +127,7 @@ This page is to document how to install popular software programs related to seq
 ### Quick links:
 
 - Home page: http://swift.cmbi.ru.nl/gv/dssp/
+- Mac install: http://biskit.pasteur.fr/install/applications/dssp or http://proteinz.blogspot.com/2013/02/compiling-dssp-on-osx-lion-redux.html
 
 ### Installation for Ubuntu/Linux
 
