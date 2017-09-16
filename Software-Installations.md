@@ -30,7 +30,7 @@ This page is to document how to install popular software programs related to seq
 
         needle
 
-### Installation for Mac OSX
+### Installation for Mac OSX and other Unix systems
 
 1. Just install from source
 
