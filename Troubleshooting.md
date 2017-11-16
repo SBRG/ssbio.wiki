@@ -5,6 +5,85 @@
 See: http://stackoverflow.com/questions/5178416/pip-install-lxml-error
 
 
+## nglviewer fresh install tips
+
+These are some tips I gathered on troubleshooting nglviewer in the Jupyter notebook. The easiest thing to do is just make sure everything's fresh and installed correctly...
+
+- Delete the folders 
+
+        rm -rf ~/anaconda3/share/jupyter/nbextensions/nglview-js-widgets/  # or wherever your python installation is
+        ~/.local/share/jupyter/nbextensions/nglview-js-widgets/ 
+
+- Uninstall any installations of nglview, try multiple times just to be sure 
+
+        conda uninstall nglview 
+        pip uninstall nglview 
+
+- Check your installations versions of widgetsnbextension, ipywidgets, and ipython 
+
+        conda list 
+        
+        widgetsnbextension        3.0.2            py36hd01bb71_1 
+        ipywidgets                7.0.3                    py36_1    conda-forge 
+        ipython                   6.1.0            py36hc72a948_1 
+    
+    - ipywidgets version 7 is compatible with widgetsnbextension 3 
+    - ipywidgets version 6 is compatible with widgetsnbextension 2 
+
+- Double check if you are having two ipywidgets version (e.g: one installed via pip and one installed via conda)
+ 
+    - To uninstall: 
+
+            conda remove ipywidgets –force 
+            pip uninstall ipywidgets 
+
+    - You can just try installing nglview next as it will install ipywidgets as a dependency 
+
+        - Or do: 
+
+                pip install ipywidgets 
+
+        - Or: 
+
+                conda install -c conda-forge ipywidgets 
+
+- Reinstall nglview 
+
+        conda config --add channels conda-forge 
+        conda install nglview -c bioconda 
+
+    - Or.. 
+
+            pip install nglview 
+
+- Check your enabled nbextensions 
+
+        jupyter-nbextension list 
+
+- Make sure widgets are enabled 
+
+        jupyter nbextension install widgetsnbextension --py --sys-prefix 
+        jupyter nbextension enable --py --sys-prefix widgetsnbextension 
+        jupyter-nbextension enable nglview --py --sys-prefix  # or: nglview enable
+
+
+    - nglview_main seems to be disabled on mine 
+
+- Restart everything
+
+        kill $(pgrep jupyter)
+        jupyter notebook 
+
+- Other testing things 
+
+    - Try everything here: https://github.com/arose/nglview/wiki/Q&A 
+
+    - Test if your ipywidgets works 
+
+            import ipywidgets 
+            ipywidgets.Text("hello") 
+
+
 ## I-TASSER
 
 ### `exp.dat: Line-XXX is missed !!!!!!`
