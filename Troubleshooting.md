@@ -12,7 +12,7 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
 - Delete the folders 
 
         rm -rf ~/anaconda3/share/jupyter/nbextensions/nglview-js-widgets/  # or wherever your python installation is, check /usr/local/share/jupyter/nbextensions or ~/.jupyter/nbextensions
-        ~/.local/share/jupyter/nbextensions/nglview-js-widgets/ 
+        rm -rf ~/.local/share/jupyter/nbextensions/nglview-js-widgets/ 
 
 - Uninstall any installations of nglview, try multiple times just to be sure 
 
