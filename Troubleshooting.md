@@ -1,13 +1,32 @@
-## Package setup
+# Install errors with pip
 
-### `make sure the development packages of libxml2 and libxslt are installed`
+## libxml library errors
 
+### Error
+During `pip install ssbio`: 
+
+    make sure the development packages of libxml2 and libxslt are installed
+
+### Solution
 See: http://stackoverflow.com/questions/5178416/pip-install-lxml-error
+- For Ubuntu/Debian:
+
+        sudo apt-get install python-dev libxml2-dev libxslt1-dev zlib1g-dev
+
+- For CentOS/Fedora/Red Hat:
+
+        yum install libxslt-devel libxml2-devel
+
+***
 
 
-## nglviewer fresh install tips
+# Issues with the Jupyter notebook
+
+## Tips for nglview
 
 These are some tips I gathered on troubleshooting nglviewer in the Jupyter notebook. The easiest thing to do is just make sure everything's fresh and installed correctly...
+
+### Fresh install
 
 - Delete the folders 
 
@@ -66,7 +85,6 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
         jupyter nbextension enable --py --sys-prefix widgetsnbextension 
         jupyter-nbextension enable nglview --py --sys-prefix  # or: nglview enable
 
-
     - nglview_main seems to be disabled on mine 
 
 - Restart everything
@@ -84,14 +102,21 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
             ipywidgets.Text("hello") 
 
 
-## I-TASSER
+***
 
-### `exp.dat: Line-XXX is missed !!!!!!`
 
-### Problem
+# Issues with external software
 
-- /I-TASSER4.4/bin/solve does not run properly on a 64-bit system, giving this error in your I-TASSER output files for a sequence.
-- If you try running it manually, you get this error:
+## Running I-TASSER for a protein sequence
+
+### Error
+
+        exp.dat: Line-XXX is missed !!!!!!
+
+### Explanation
+
+- `I-TASSER4.4/bin/solve` does not run properly on a 64-bit system, giving this error in your I-TASSER output files for a sequence.
+- If you try running it (`/path/to/I-TASSER4.4/bin/solve`) manually, you get this error:
 
         ./solve: /lib/ld-linux.so.2: bad ELF interpreter: No such file or directory
 
@@ -101,8 +126,9 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
 
 ### Solution 2
 
-- Download this executable: [https://github.com/nmih/ssbio/blob/master/ssbio/etc/solve](https://github.com/nmih/ssbio/blob/master/ssbio/etc/solve), obtained from [here](http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57).
-- Replace /I-TASSER4.4/bin/solve with the new file, and try running:
+- Download this executable: [solve](https://zhanglab.ccmb.med.umich.edu/bbs/sites/default/files/solve.pdf), obtained from [here](http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57).
+- Rename it from `solve.pdf` to `solve`
+- Replace `I-TASSER4.4/bin/solve` with the new file, and try running:
 
         ./solve
 
