@@ -175,3 +175,17 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
 3. Install with
 
         sudo make install
+
+
+
+
+## EMBOSS
+On Unix you may encounter:
+
+       /usr/local/bin/embossupdate: error while loading shared libraries: libnucleus.so.6: cannot open shared object file: No such file or directory
+
+Just run (according to https://www.biostars.org/p/86327/):
+
+       sudo ldconfig
+
+And try running an EMBOSS program, such as `needle`.
