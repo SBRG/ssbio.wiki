@@ -139,3 +139,39 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
 1. Troubleshooting: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3464#comment-3089
 2. Fixed solve: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/57#comment-181
 3. STRIDE: http://zhanglab.ccmb.med.umich.edu/bbs/?q=node/3760#comment-3617
+
+
+
+## freesasa
+### Quick links:
+
+- Home page: http://freesasa.github.io/
+- Github: https://github.com/mittinatten/freesasa
+
+### Installation for Ubuntu/Linux
+
+**NOTE**: these instructions are for Ubuntu 17.04 with an Anaconda3 installation
+
+**NOTE**: freesasa Python bindings do not work with Python 3 - ssbio wraps the command line execution
+
+**TODO**: investigate proper installation
+    
+- see: https://github.com/mittinatten/freesasa/issues/15, https://github.com/mittinatten/freesasa/commit/3cdcebdc8c1b21d17d7b36de36a0ab3a9aee458f
+- related: https://github.com/mittinatten/freesasa/issues/18
+
+1. Download the latest tarball (see home page), expand it and run
+
+        ./configure --enable-python-bindings CFLAGS="-fPIC -O2"
+        make
+
+2. Edit the freesasa-2.0/bindings/Makefile, lines 805, 809, 815 to change
+
+        python setup.py [...]
+
+    to
+
+        /path/to/anaconda/python setup.py [...]
+
+3. Install with
+
+        sudo make install
