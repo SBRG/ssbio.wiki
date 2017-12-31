@@ -1,1 +1,1 @@
-This page has been moved to the ReadTheDocs page: [External software table and installation guides](http://ssbio.readthedocs.io/en/latest/software.html)
+This page has been moved to the ReadTheDocs page: [External software list and installation guides](http://ssbio.readthedocs.io/en/latest/software.html)
