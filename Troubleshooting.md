@@ -122,7 +122,7 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
 
 - Other testing things 
 
-    - Try everything here: https://github.com/arose/nglview/wiki/Q&A 
+    - Try everything here: https://github.com/arose/nglview/blob/master/docs/FAQ.md
 
     - Test if your ipywidgets works 
 
