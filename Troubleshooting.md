@@ -1,3 +1,24 @@
+Table of Contents
+=================
+
+   * [Install errors with pip](#install-errors-with-pip)
+      * [libxml library errors](#libxml-library-errors)
+         * [Error](#error)
+         * [Solution](#solution)
+   * [Installation tips](#installation-tips)
+      * [FreeSASA Python bindings](#freesasa-python-bindings)
+   * [Issues with the Jupyter notebook](#issues-with-the-jupyter-notebook)
+      * [Tips for nglview](#tips-for-nglview)
+         * [Fresh install](#fresh-install)
+   * [Issues with external software](#issues-with-external-software)
+      * [Running I-TASSER for a protein sequence](#running-i-tasser-for-a-protein-sequence)
+         * [Error](#error-1)
+         * [Explanation](#explanation)
+         * [Solution 1](#solution-1)
+         * [Solution 2](#solution-2)
+         * [Sources](#sources)
+      * [EMBOSS](#emboss)
+
 # Install errors with pip
 
 ## libxml library errors
