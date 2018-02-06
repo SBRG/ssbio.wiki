@@ -38,6 +38,17 @@ See: http://stackoverflow.com/questions/5178416/pip-install-lxml-error
 
         yum install libxslt-devel libxml2-devel
 
+## Missing glpsol
+
+### Error
+During `pip install ssbio`: 
+ 
+    subprocess.CalledProcessError: Command '['which', 'glpsol']' returned non-zero exit status 1.
+
+### Solution
+    
+    pip install swiglpk --only-binary swiglpk
+
 ***
 
 # Installation tips
