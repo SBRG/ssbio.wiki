@@ -113,7 +113,7 @@ These are some tips I gathered on troubleshooting nglviewer in the Jupyter noteb
  
     - To uninstall: 
 
-            conda remove ipywidgets –force 
+            conda remove ipywidgets --force 
             pip uninstall ipywidgets 
 
     - You can just try installing nglview next as it will install ipywidgets as a dependency 
